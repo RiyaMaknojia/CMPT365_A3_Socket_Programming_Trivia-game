@@ -1,4 +1,4 @@
-# ⚡ Multiplayer Trivia Duel (CMPT 371)
+# ⚡ Multiplayer Trivia Duel (CMPT 365)
 
 ## **Group Members**
 
